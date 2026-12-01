@@ -1,0 +1,34 @@
+# Replace the repository placeholder and branch with your GitHub source.
+name: shopping-assistant-demo
+region: nyc
+services:
+  - name: shopping-assistant
+    github:
+      repo: bellomusodiq/shopping-assistant
+      branch: main
+      deploy_on_push: true
+    source_dir: /
+    dockerfile_path: Dockerfile
+    http_port: 5000
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-1gb
+    health_check:
+      http_path: /api/health
+      initial_delay_seconds: 60
+    envs:
+      - key: STATE_DB
+        value: /tmp/shopping-assistant-state.sqlite
+        scope: RUN_TIME
+        type: GENERAL
+      - key: NLU_BACKEND
+        value: onnx
+        scope: RUN_TIME
+        type: GENERAL
+      - key: NLU_TRIAL
+        value: /app
+        scope: RUN_TIME
+        type: GENERAL
+      - key: CATALOG_INDEX
+        value: /app/catalog-100k.sqlite
+        scope: RUN_TIME
+        type: GENERAL

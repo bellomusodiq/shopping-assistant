@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "settings": {
+      "model": "nreimers/MiniLM-L6-H384-uncased",
+      "model_revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0",
+      "lr": 5e-05,
+      "slot_weight": 1.0,
+      "epochs": 200,
+      "seed": 42,
+      "max_length": 512,
+      "batch_size": 64,
+      "cpu_threads": 4,
+      "training_device": "cuda",
+      "training_device_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "manifest_sha256": "84fcf398692e18787acda4c9bc078081246fa3f303e4a9bfb848548b999b7b01",
+      "train_dialogues": 191502,
+      "validation_dialogues": 3000,
+      "streaming": true,
+      "shuffle_buffer": 4096,
+      "full_data": true,
+      "patience": 0,
+      "save_resume": true,
+      "init_from": "C:\\Users\\Gaming\\Documents\\chatbot\\experiments\\shopping-nlu-multiturn-v4\\minilm-l6-lr5e-05-slot1",
+      "parameters": 22744401,
+      "online_injection": true,
+      "template_sha256": "30c1a0b16f7bf38dfd047c5f02dff317640dd80201adecc948164094f6b338a5",
+      "online_history_messages": 0
+    },
+    "dataset": "C:\\Users\\Gaming\\Documents\\chatbot\\datasets\\normalized",
+    "split_limits": [
+      191502,
+      3000,
+      3000
+    ],
+    "mlflow_db": "C:\\Users\\Gaming\\Documents\\chatbot\\experiments\\shopping-nlu-stateless-clear-cart-v2\\mlflow.db"
+  },
+  "mlflow_run_id": "853232b23e3143e994c46e5d28583866"
+}

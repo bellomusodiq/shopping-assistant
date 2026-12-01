@@ -1,0 +1,6 @@
+catalog-seed.sql.gz
+state.sqlite
+__pycache__
+*.py[cod]
+web/
+*.pt.tmp
